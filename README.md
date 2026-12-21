@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I'm working on full stack applications that help generate more profit for businesses. <br>🌱 I’m currently learning more about how to rage prompt like the pros. <br>💬 Ask me about anything related to autonomous vehicles and mechanical keyboards. <br>
+🔭 I'm working on full stack applications that help generate more profit for businesses in my free time. I am also working on making better Robotaxis @Motional <br>🌱 I’m currently learning more about how to rage prompt like the pros. <br>💬 Ask me about anything related to autonomous vehicles and mechanical keyboards. <br>
 
 
 ## 🌐 Socials:
